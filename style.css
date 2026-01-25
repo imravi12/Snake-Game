@@ -23,7 +23,7 @@ body {
     --space-3xl: 48px;
 
     /* Border color */
-    --border-primary-color:#33333;
+    --border-primary-color:#333333;
 
     /* Border Radius */
     --border-radius-xs: 4px;
@@ -48,6 +48,11 @@ section{
 
 section{
     padding: var(--space-2xl);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* background-color: rgb(9, 9, 75); */
+    gap: var(--space-lg);
 }
 
 section .infos{
@@ -60,4 +65,9 @@ section .infos{
     padding: var(--space-sm) var(--space-md);
     border: 1px solid var(--border-primary-color);
     border-radius: var(--border-radius-sm);
+}
+
+.board{
+    border: 1px solid var(--border-primary-color);
+    flex-grow: 1;
 }
